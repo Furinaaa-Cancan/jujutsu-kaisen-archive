@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按角色、篇章与素材类型浏览咒术回战的官方公开宣传图，查阅原图与出处。">
+  <title>咒术回战同人素材整理库</title>
+  <link rel="stylesheet" href="archive.css">
+  <script src="archive.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="mast"><span lang="en">Jujutsu Kaisen / Fan Archive</span><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive">GitHub ↗</a></div>
+    <h1>咒术回战<span>同人素材整理库</span></h1>
+    <nav aria-label="资料"><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/tree/main/assets/fonts">排版字体 ↗</a><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/tree/main/assets/palettes">主视觉色板 ↗</a></nav>
+  </header>
+  <main>
+    <form role="search">
+      <label>素材分类<select id="category"><option value="">全部分类</option></select></label>
+      <label>搜索素材<input type="search" id="query" placeholder="角色、篇章、集数或标题" autocomplete="off"></label>
+    </form>
+    <p id="status" role="status">正在载入素材清单…</p>
+    <noscript><p>请启用 JavaScript 或在 GitHub 仓库中按分类浏览。</p></noscript>
+    <ul id="results"></ul>
+    <div class="pager" hidden><button id="previous" type="button">上一页</button><span id="page"></span><button id="next" type="button">下一页</button></div>
+    <template id="card"><li><a class="preview"><img loading="lazy" alt=""></a><div class="caption"><small></small><a class="name"></a><a class="source">出处 ↗</a></div></li></template>
+  </main>
+  <footer>仅限非商业同人参考。图片权利归各自权利人。<a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/blob/main/使用协议.md">使用说明 ↗</a></footer>
+</body>
+</html>

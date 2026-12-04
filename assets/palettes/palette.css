@@ -1,0 +1,49 @@
+/* 第1期 キービジュアル第2弾 */
+.kv-03 {
+  --color-1: #2A161D;
+  --color-2: #130F15;
+  --color-3: #6C4255;
+  --color-4: #D1D8DE;
+  --color-5: #A48D98;
+  --color-6: #541A20;
+}
+
+/* 劇場版 呪術廻戦 0 キービジュアル */
+.kv-10 {
+  --color-1: #1E1F22;
+  --color-2: #3A3D41;
+  --color-3: #7D7568;
+  --color-4: #B8A98D;
+  --color-5: #DDD5B6;
+  --color-6: #61423E;
+}
+
+/* 第2期 懐玉・玉折 キービジュアル */
+.kv-14 {
+  --color-1: #32394D;
+  --color-2: #8F94B2;
+  --color-3: #5B607D;
+  --color-4: #CECAD7;
+  --color-5: #F0EFF3;
+  --color-6: #2A55C6;
+}
+
+/* 第2期 渋谷事変 キービジュアル */
+.kv-15 {
+  --color-1: #1F1830;
+  --color-2: #775A97;
+  --color-3: #553972;
+  --color-4: #A085B5;
+  --color-5: #3F2D59;
+  --color-6: #BFAFCB;
+}
+
+/* 第3期 死滅回游 前編 キービジュアル */
+.kv-23 {
+  --color-1: #466890;
+  --color-2: #13293D;
+  --color-3: #262F55;
+  --color-4: #EBD7D2;
+  --color-5: #8FA5B6;
+  --color-6: #443755;
+}
