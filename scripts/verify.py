@@ -1,6 +1,7 @@
 """Check the published image inventory from the repository root."""
 import csv
 import hashlib
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,13 +24,15 @@ def verify():
         digest = hashlib.md5(data).hexdigest()
         if digest != image['md5'] or len(data) != int(image['bytes']):
             raise ValueError(f'File differs from inventory: {relative}')
-        if digest in digests or relative in expected_paths:
+        canonical_path = unicodedata.normalize('NFC', relative.as_posix())
+        if digest in digests or canonical_path in expected_paths:
             raise ValueError(f'Duplicate entry: {relative}')
         digests.add(digest)
-        expected_paths.add(relative)
+        expected_paths.add(canonical_path)
 
     suffixes = {'.jpg', '.jpeg', '.png', '.webp', '.gif'}
-    actual_paths = {path.relative_to(ROOT) for path in (ROOT / 'assets').rglob('*')
+    actual_paths = {unicodedata.normalize('NFC', path.relative_to(ROOT).as_posix())
+                    for path in (ROOT / 'assets').rglob('*')
                     if path.suffix.lower() in suffixes and not path.name.startswith('._')}
     if not images or actual_paths != expected_paths:
         raise ValueError(f'Unmatched asset paths: {actual_paths ^ expected_paths}')
