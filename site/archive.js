@@ -16,6 +16,15 @@ if (japanese) {
   query.placeholder = 'キャラクター名・話数・章・タイトル';
 }
 const groups = {
+  'cursed-clash': 'Cursed Clash 戦華双乱',
+  kaigyokugyokusetsu: 'Hidden Inventory Premature Death 懐玉・玉折 劇場版総集編',
+  shibuyashimetsu: 'Shibuya Incident Culling Game 渋谷事変 死滅回游 先行上映',
+  'phantom-parade-2ndanniversary': 'Phantom Parade 2nd anniversary ファントムパレード 2周年',
+  'phantom-parade-2.5thanniversary': 'Phantom Parade 2.5th anniversary ファントムパレード 2.5周年',
+  'phantom-parade-3rdanniversary': 'Phantom Parade 3rd anniversary ファントムパレード 3周年',
+  specialevent: 'Juju Fes 2021 じゅじゅフェス',
+  jujufes2023: 'Juju Fes 2023 じゅじゅフェス', jujufes2024: 'Juju Fes 2024 じゅじゅフェス',
+  jujufes2026: 'Juju Fes 2026 じゅじゅフェス', specialproject2024: 'Jump Festa 2024 ジャンプフェスタ',
   'hidden-inventory': 'Hidden Inventory 懐玉 玉折', shibuya: 'Shibuya Incident 渋谷事変',
   'culling-game': 'Culling Game 死滅回游', 'movie-0': 'Jujutsu Kaisen 0 劇場版 呪術廻戦 0',
   'season-1': 'Season 1 第1期', 'season-2': 'Season 2 第2期', 'season-3': 'Season 3 第3期',

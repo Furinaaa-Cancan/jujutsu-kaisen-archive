@@ -1,6 +1,6 @@
 # Character illustrations / キャラクター立ち絵
 
-123 images · [English index](../../README.md) · [日本語の目録](../../README.ja.md)
+150 images · [English index](../../README.md) · [日本語の目録](../../README.ja.md)
 
 | Image / 画像 | Dimensions / 寸法 | Source / 出典 |
 | --- | ---: | --- |
@@ -33,6 +33,33 @@
 | [麗美](../../assets/character-art/culling-game/%E9%BA%97%E7%BE%8E-chara_detail21-413a0633d7.png) | 750 × 1094 | [Source / 出典](https://jujutsukaisen.jp/character/) |
 | [黄櫨 折](../../assets/character-art/culling-game/%E9%BB%84%E6%AB%A8-%E6%8A%98-chara_detail22-5bc6c452bc.png) | 750 × 1094 | [Source / 出典](https://jujutsukaisen.jp/character/) |
 | [黒沐死](../../assets/character-art/culling-game/%E9%BB%92%E6%B2%90%E6%AD%BB-chara_detail27-1fd1aaf87c.png) | 750 × 1094 | [Source / 出典](https://jujutsukaisen.jp/character/) |
+| [脹相 · Cursed Clash](../../assets/character-art/cursed-clash/choso-ill-6e497bb3bf.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/choso.html) |
+| [壊相/血塗 · Cursed Clash](../../assets/character-art/cursed-clash/eso_kechizu-ill-d9621d1784.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/eso_kechizu.html) |
+| [伏黒恵 · Cursed Clash](../../assets/character-art/cursed-clash/fushiguro-ill-bee80406bb.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/fushiguro.html) |
+| [夏油傑 · Cursed Clash](../../assets/character-art/cursed-clash/getou-ill-c718beb2bb.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/getou.html) |
+| [夏油傑（懐玉・玉折） · Cursed Clash](../../assets/character-art/cursed-clash/getou_kg-ill-17d609e299.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/getou_kg.html) |
+| [五条悟 · Cursed Clash](../../assets/character-art/cursed-clash/gojo-ill-ea6fd58d94.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/gojo.html) |
+| [五条悟（懐玉・玉折） · Cursed Clash](../../assets/character-art/cursed-clash/gojo_kg-ill-1b82ea62eb.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/gojo_kg.html) |
+| [花御 · Cursed Clash](../../assets/character-art/cursed-clash/hanami-ill-f40afefb0c.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/hanami.html) |
+| [狗巻棘 · Cursed Clash](../../assets/character-art/cursed-clash/inumaki-ill-d090622188.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/inumaki.html) |
+| [虎杖悠仁 · Cursed Clash](../../assets/character-art/cursed-clash/itadori-ill-b4fe2a2f1f.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/itadori.html) |
+| [漏瑚 · Cursed Clash](../../assets/character-art/cursed-clash/jogo-ill-58f1bb91bc.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/jogo.html) |
+| [加茂憲紀 · Cursed Clash](../../assets/character-art/cursed-clash/kamo-ill-ddc5accf5b.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/kamo.html) |
+| [釘崎野薔薇 · Cursed Clash](../../assets/character-art/cursed-clash/kugisaki-ill-53ce1b1574.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/kugisaki.html) |
+| [真人 · Cursed Clash](../../assets/character-art/cursed-clash/mahito-ill-a684e22cf2.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/mahito.html) |
+| [禪院真依 · Cursed Clash](../../assets/character-art/cursed-clash/mai-ill-8f99775aeb.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/mai.html) |
+| [小松未可子 · Cursed Clash](../../assets/character-art/cursed-clash/maki-ill-5a3289e00e.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/maki.html) |
+| [究極メカ丸 · Cursed Clash](../../assets/character-art/cursed-clash/mechamaru-ill-61d42b9853.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/mechamaru.html) |
+| [冥冥 · Cursed Clash](../../assets/character-art/cursed-clash/meimei-ill-065064c77c.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/meimei.html) |
+| [三輪霞 · Cursed Clash](../../assets/character-art/cursed-clash/miwa-ill-c84b9105c3.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/miwa.html) |
+| [七海建人 · Cursed Clash](../../assets/character-art/cursed-clash/nanami-ill-71cd2d27bf.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/nanami.html) |
+| [禪院直毘人 · Cursed Clash](../../assets/character-art/cursed-clash/naobito-ill-9fc52900b8.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/naobito.html) |
+| [西宮桃 · Cursed Clash](../../assets/character-art/cursed-clash/nishimiya-ill-65e138aab5.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/nishimiya.html) |
+| [乙骨憂太 · Cursed Clash](../../assets/character-art/cursed-clash/okkotu-ill-c038aa35b0.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/okkotu.html) |
+| [パンダ · Cursed Clash](../../assets/character-art/cursed-clash/panda-ill-09af5a96af.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/panda.html) |
+| [両面宿儺 · Cursed Clash](../../assets/character-art/cursed-clash/sukuna-ill-7cfb173cbe.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/sukuna.html) |
+| [東堂葵 · Cursed Clash](../../assets/character-art/cursed-clash/todo-ill-ece81d7908.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/todo.html) |
+| [伏黒甚爾 · Cursed Clash](../../assets/character-art/cursed-clash/toji-ill-68574ef0d7.png) | 1000 × 2000 | [Source / 出典](https://jj-senkasouran.bn-ent.net/character/toji.html) |
 | [七海建人](../../assets/character-art/hidden-inventory/%E4%B8%83%E6%B5%B7%E5%BB%BA%E4%BA%BA-chara_detail6_2nd-d931e7601b.png) | 750 × 1094 | [Source / 出典](https://jujutsukaisen.jp/character/category6.php) |
 | [九十九由基](../../assets/character-art/hidden-inventory/%E4%B9%9D%E5%8D%81%E4%B9%9D%E7%94%B1%E5%9F%BA-chara_detail13_2nd-bc3c9dd40e.png) | 750 × 1094 | [Source / 出典](https://jujutsukaisen.jp/character/category6.php) |
 | [五条 悟](../../assets/character-art/hidden-inventory/%E4%BA%94%E6%9D%A1-%E6%82%9F-chara_detail1_2nd-9e06ef20d0.png) | 750 × 1094 | [Source / 出典](https://jujutsukaisen.jp/character/category6.php) |

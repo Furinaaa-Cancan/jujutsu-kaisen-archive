@@ -4,7 +4,7 @@
 
 [Open the gallery](https://furinaaa-cancan.github.io/jujutsu-kaisen-archive/) · [Image manifest](catalog/assets.csv) · [Source records](catalog/sources.csv)
 
-Browse **2,048 images** (403.7 MiB) from **705 source pages**. The archive follows *Jujutsu Kaisen* from its manga covers and first-season character designs through *Jujutsu Kaisen 0*, the Shibuya Incident and the Culling Game. It also includes *Jujutsu Kaisen Modulo*, game publicity, stage productions and exhibitions.
+Browse **3,147 images** (561.4 MiB) from **1,179 source pages**. The archive follows *Jujutsu Kaisen* from its manga covers and first-season character designs through *Jujutsu Kaisen 0*, the Shibuya Incident and the Culling Game. It also includes *Jujutsu Kaisen Modulo*, game publicity, stage productions and exhibitions.
 
 <table><tr>
 <td align="center"><a href="assets/key-visuals/anniversary-gallery/kv04-363c9df8ee.jpg"><img src="assets/key-visuals/anniversary-gallery/kv04-363c9df8ee.jpg" alt="Season 1" width="220"></a><br>Season 1</td>
@@ -15,6 +15,8 @@ Browse **2,048 images** (403.7 MiB) from **705 source pages**. The archive follo
 
 ## Explore the collection
 
+- **Stage costumes** · Compare cast portraits from five stage productions. [2022](assets/event-art/stage-2022/) · [2023](assets/event-art/stage-2023/) · [2024](assets/event-art/stage-2024/) · [2025](assets/event-art/stage-2025/) · [2026](assets/event-art/stage-2026/)
+- **Game artwork** · Browse the publisher’s *Cursed Clash* character illustrations and preview stills, or find the *Phantom Parade* third-anniversary wallpapers. [Character art](assets/character-art/cursed-clash/) · [Preview stills](assets/game-art/cursed-clash/) · [Anniversary downloads and publicity](assets/game-art/phantom-parade-3rdanniversary/)
 - **Film** · Find character illustrations, revival screening artwork and Blu-ray retailer bonuses from *Jujutsu Kaisen 0*. [Film character art](assets/character-art/movie-0/) · [Disc artwork](assets/disc-art/movie-0/)
 - **Exhibitions** · Browse the original manga exhibition’s merchandise photographs and MBS’s visuals for the *Hidden Inventory / Premature Death* and *Shibuya Incident* exhibition. [Manga exhibition](https://jujutsuten.com/goods/) · [Animation exhibition](https://www.mbs.jp/jujutsukaisenten/)
 - **Games** · Explore the *Phantom Parade* first-anniversary illustrations and event timeline. [Anniversary artwork](assets/game-art/phantom-parade-anniversary/)
@@ -22,19 +24,19 @@ Browse **2,048 images** (403.7 MiB) from **705 source pages**. The archive follo
 | Category | Images | Original files |
 | --- | ---: | --- |
 | [Key visuals and posters](catalog/categories/key-visuals.md) | 29 | [Browse files](assets/key-visuals/) |
-| [Character illustrations](catalog/categories/character-art.md) | 123 | [Browse files](assets/character-art/) |
+| [Character illustrations](catalog/categories/character-art.md) | 150 | [Browse files](assets/character-art/) |
 | [Character portraits](catalog/categories/portraits.md) | 125 | [Browse files](assets/portraits/) |
 | [Episode stills](catalog/categories/episode-stills.md) | 517 | [Browse files](assets/episode-stills/) |
 | [Book covers](catalog/categories/book-covers.md) | 36 | [Browse files](assets/book-covers/) |
 | [Series logos](catalog/categories/logos.md) | 3 | [Browse files](assets/logos/) |
-| [Collectible cards and prints](catalog/categories/cards.md) | 181 | [Browse files](assets/cards/) |
-| [Acrylic stands](catalog/categories/acrylic-stands.md) | 314 | [Browse files](assets/acrylic-stands/) |
-| [Merchandise](catalog/categories/merchandise.md) | 383 | [Browse files](assets/merchandise/) |
+| [Collectible cards and prints](catalog/categories/cards.md) | 346 | [Browse files](assets/cards/) |
+| [Acrylic stands](catalog/categories/acrylic-stands.md) | 374 | [Browse files](assets/acrylic-stands/) |
+| [Merchandise](catalog/categories/merchandise.md) | 805 | [Browse files](assets/merchandise/) |
 | [PV and music video thumbnails](catalog/categories/video-thumbnails.md) | 37 | [Browse files](assets/video-thumbnails/) |
-| [Music artwork](catalog/categories/music-art.md) | 19 | [Browse files](assets/music-art/) |
-| [Blu-ray and DVD artwork](catalog/categories/disc-art.md) | 66 | [Browse files](assets/disc-art/) |
-| [Game publicity](catalog/categories/game-art.md) | 36 | [Browse files](assets/game-art/) |
-| [Stage and exhibition visuals](catalog/categories/event-art.md) | 14 | [Browse files](assets/event-art/) |
+| [Music artwork](catalog/categories/music-art.md) | 29 | [Browse files](assets/music-art/) |
+| [Blu-ray and DVD artwork](catalog/categories/disc-art.md) | 165 | [Browse files](assets/disc-art/) |
+| [Game publicity](catalog/categories/game-art.md) | 177 | [Browse files](assets/game-art/) |
+| [Stage and exhibition visuals](catalog/categories/event-art.md) | 189 | [Browse files](assets/event-art/) |
 | [Anime press images](catalog/categories/publicity.md) | 165 | [Browse files](assets/publicity/) |
 
 [Noto Serif JP font and license](assets/fonts/noto-serif-jp/) · [Five key visual color palettes](assets/palettes/) · [Official merchandise index · 5,991 listings](catalog/merchandise.csv)

@@ -1,6 +1,6 @@
 # Blu-ray and DVD artwork / Blu-ray・DVD 関連ビジュアル
 
-66 images · [English index](../../README.md) · [日本語の目録](../../README.ja.md)
+165 images · [English index](../../README.md) · [日本語の目録](../../README.ja.md)
 
 | Image / 画像 | Dimensions / 寸法 | Source / 出典 |
 | --- | ---: | --- |
@@ -36,6 +36,29 @@
 | [渋谷事変 6 · vol8](../../assets/disc-art/blu-ray-dvd/vol8-091850b54c.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/vol08_2nd.php) |
 | [Vol.8 · vol8](../../assets/disc-art/blu-ray-dvd/vol8-e74d06cb23.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/vol08_1st.php) |
 | [渋谷事変 6 · vol8_img](../../assets/disc-art/blu-ray-dvd/vol8_img-f20008f959.jpg) | 840 × 472 | [Source / 出典](https://jujutsukaisen.jp/bddvd/vol08_2nd.php) |
+| [『劇場版総集編 呪術廻戦 懐玉・玉折』Blu-ray &amp; DVD 2025年12月17日（水）発売 · gekijou_tenkai](../../assets/disc-art/kaigyokugyokusetsu/gekijou_tenkai-cd0a421a54.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu.php) |
+| [◆ Amazon · tokuten_amazon_01](../../assets/disc-art/kaigyokugyokusetsu/tokuten_amazon_01-879804624f.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ Amazon · tokuten_amazon_02](../../assets/disc-art/kaigyokugyokusetsu/tokuten_amazon_02-0fc5c33618.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ Amazon · tokuten_amazon_03](../../assets/disc-art/kaigyokugyokusetsu/tokuten_amazon_03-6a09a95804.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_01](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_01-1db8451ef5.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_02](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_02-16ed4e42f0.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_03](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_03-a2dfd84004.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_04](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_04-242f81924d.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_05](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_05-70e3e18f62.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_06](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_06-618d54ef56.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_07](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_07-bc51fcb3cb.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_08](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_08-59d4a7df4f.jpg) | 840 × 592 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ アニメイト · tokuten_animate_09](../../assets/disc-art/kaigyokugyokusetsu/tokuten_animate_09-df6e3203a2.png) | 840 × 592 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [法人共通メーカー早期予約特典 · tokuten_early](../../assets/disc-art/kaigyokugyokusetsu/tokuten_early-640f891203.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ MAPPA online shop · tokuten_mappa_01](../../assets/disc-art/kaigyokugyokusetsu/tokuten_mappa_01-d9986f6851.jpg) | 840 × 607 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ MAPPA online shop · tokuten_mappa_02](../../assets/disc-art/kaigyokugyokusetsu/tokuten_mappa_02-cbd462bf3d.jpg) | 840 × 574 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_01](../../assets/disc-art/kaigyokugyokusetsu/tokuten_rakuten_01-098934ae51.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_02](../../assets/disc-art/kaigyokugyokusetsu/tokuten_rakuten_02-ec9080e48b.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_03](../../assets/disc-art/kaigyokugyokusetsu/tokuten_rakuten_03-36a48c4462.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_04](../../assets/disc-art/kaigyokugyokusetsu/tokuten_rakuten_04-558a048307.jpg) | 840 × 295 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ TOHO animation STORE · tokuten_tas_01](../../assets/disc-art/kaigyokugyokusetsu/tokuten_tas_01-6d30334b2d.jpg) | 840 × 840 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ TOHO animation STORE · tokuten_tas_02](../../assets/disc-art/kaigyokugyokusetsu/tokuten_tas_02-b16ca400ce.jpg) | 840 × 682 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
+| [◆ TOHO animation STORE · tokuten_tas_03](../../assets/disc-art/kaigyokugyokusetsu/tokuten_tas_03-084f53fd5a.jpg) | 840 × 381 | [Source / 出典](https://jujutsukaisen.jp/bddvd/gekijou_kaigyokugyokusetsu_tokuten.php) |
 | [劇場版 呪術廻戦 0 · キャラクターデザイン： · goukaban_01](../../assets/disc-art/movie-0/goukaban_01-4a498df00d.jpg) | 800 × 546 | [Source / 出典](https://jujutsukaisen-movie.jp/bddvd/) |
 | [劇場版 呪術廻戦 0 · キャラクターデザイン： · goukaban_02](../../assets/disc-art/movie-0/goukaban_02-144e2e0314.jpg) | 800 × 336 | [Source / 出典](https://jujutsukaisen-movie.jp/bddvd/) |
 | [劇場版 呪術廻戦 0 · Blu-ray 仕様 · jk_goukaban](../../assets/disc-art/movie-0/jk_goukaban-a1c5bde317.jpg) | 800 × 611 | [Source / 出典](https://jujutsukaisen-movie.jp/bddvd/) |
@@ -70,3 +93,79 @@
 | [劇場版 呪術廻戦 0 · 描き下ろしアクリルスタンド3個セット · tokuten_tas_05](../../assets/disc-art/movie-0/tokuten_tas_05-82fdcdfd74.jpg) | 800 × 512 | [Source / 出典](https://jujutsukaisen-movie.jp/bddvd/tokuten.html) |
 | [劇場版 呪術廻戦 0 · リバーシブルジャケット（Blu-ray） · tsujouban_01](../../assets/disc-art/movie-0/tsujouban_01-c84932cc92.jpg) | 800 × 443 | [Source / 出典](https://jujutsukaisen-movie.jp/bddvd/tsujou.html) |
 | [劇場版 呪術廻戦 0 · リバーシブルジャケット（Blu-ray） · tsujouban_02](../../assets/disc-art/movie-0/tsujouban_02-3aad224ae6.jpg) | 800 × 537 | [Source / 出典](https://jujutsukaisen-movie.jp/bddvd/tsujou.html) |
+| [◆ Amazon · tokuten_amazon01](../../assets/disc-art/season-1/tokuten_amazon01-d8f5ce6d12.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ あみあみ · tokuten_amiami01](../../assets/disc-art/season-1/tokuten_amiami01-c79d5f5eda.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate03](../../assets/disc-art/season-1/tokuten_animate03-f8a628a6a4.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate04](../../assets/disc-art/season-1/tokuten_animate04-cb9f6e1eb8.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate05](../../assets/disc-art/season-1/tokuten_animate05-c069a90582.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate06](../../assets/disc-art/season-1/tokuten_animate06-03648d5c72.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate07](../../assets/disc-art/season-1/tokuten_animate07-146b1dc8f8.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate08](../../assets/disc-art/season-1/tokuten_animate08-771f69c33a.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate09](../../assets/disc-art/season-1/tokuten_animate09-b85c1cfbeb.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate10](../../assets/disc-art/season-1/tokuten_animate10-f8c6e1a0c4.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate11](../../assets/disc-art/season-1/tokuten_animate11-8563bc50b7.jpg) | 840 × 595 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate12](../../assets/disc-art/season-1/tokuten_animate12-45578d8b05.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ アニメイト · tokuten_animate13](../../assets/disc-art/season-1/tokuten_animate13-82e0cae57e.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ ゲーマーズ · tokuten_gamers01](../../assets/disc-art/season-1/tokuten_gamers01-d1db367a52.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ ゲーマーズ · tokuten_gamers02](../../assets/disc-art/season-1/tokuten_gamers02-497d51d360.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ MAPPA online shop · tokuten_mappa01](../../assets/disc-art/season-1/tokuten_mappa01-c087a87ecd.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ MAPPA online shop · tokuten_mappa02](../../assets/disc-art/season-1/tokuten_mappa02-e058594cd1.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ 楽天ブックス · tokuten_rakuten01](../../assets/disc-art/season-1/tokuten_rakuten01-1e975bdc20.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ TOHO animation STORE · tokuten_tas01](../../assets/disc-art/season-1/tokuten_tas01-8c6d2faaa2.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ TOHO animation STORE · tokuten_tas02](../../assets/disc-art/season-1/tokuten_tas02-2a6c70b180.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ TOHO animation STORE · tokuten_tas03](../../assets/disc-art/season-1/tokuten_tas03-571692f9e8.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ TOHO animation STORE · tokuten_tas04](../../assets/disc-art/season-1/tokuten_tas04-9f4164e83b.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆タワーレコード ※一部店舗を除く · tokuten_tower01](../../assets/disc-art/season-1/tokuten_tower01-399408f8e5.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ TSUTAYA · tokuten_tsutaya01](../../assets/disc-art/season-1/tokuten_tsutaya01-07b4f90a1c.jpg) | 840 × 420 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_1st.php) |
+| [◆ Amazon · tokuten_amazon2](../../assets/disc-art/season-2/tokuten_amazon2-707b3c5fb2.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ Amazon · tokuten_amazon](../../assets/disc-art/season-2/tokuten_amazon-1ac5c7893a.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ アニメイト · tokuten_animate_1](../../assets/disc-art/season-2/tokuten_animate_1-9d16379de6.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ アニメイト · tokuten_animate_2](../../assets/disc-art/season-2/tokuten_animate_2-36deb4676d.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ アニメイト · tokuten_animate_4](../../assets/disc-art/season-2/tokuten_animate_4-5fcc8f1e61.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ アニメイト · tokuten_animate_5](../../assets/disc-art/season-2/tokuten_animate_5-29b824bbae.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ アニメイト · tokuten_animate_6](../../assets/disc-art/season-2/tokuten_animate_6-fd015cd7d7.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ アニメイト · tokuten_animate_7](../../assets/disc-art/season-2/tokuten_animate_7-ce145a2fa6.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [法人共通メーカー早期予約特典 · tokuten_early_vol1](../../assets/disc-art/season-2/tokuten_early_vol1-4e8c63a4e7.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [法人共通メーカー早期予約特典 · tokuten_early_vol1_shibuyajihen](../../assets/disc-art/season-2/tokuten_early_vol1_shibuyajihen-3b53a8858c.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_1](../../assets/disc-art/season-2/tokuten_mappa_1-ed33c0669f.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_2](../../assets/disc-art/season-2/tokuten_mappa_2-513baf0cd7.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_3](../../assets/disc-art/season-2/tokuten_mappa_3-aba90c1611.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_4](../../assets/disc-art/season-2/tokuten_mappa_4-46a3696283.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_6](../../assets/disc-art/season-2/tokuten_mappa_6-82d5781319.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_7](../../assets/disc-art/season-2/tokuten_mappa_7-83286daa3d.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_8](../../assets/disc-art/season-2/tokuten_mappa_8-2a13516c92.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_9](../../assets/disc-art/season-2/tokuten_mappa_9-dda300c092.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ MAPPA online · tokuten_mappa_10](../../assets/disc-art/season-2/tokuten_mappa_10-9a5b06250f.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_1](../../assets/disc-art/season-2/tokuten_rakuten_1-a14b5d0763.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_2](../../assets/disc-art/season-2/tokuten_rakuten_2-75dd526237.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_4](../../assets/disc-art/season-2/tokuten_rakuten_4-4f74096d63.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ 楽天ブックス · tokuten_rakuten_5](../../assets/disc-art/season-2/tokuten_rakuten_5-50048f72a9.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ TOHO animation STORE · tokuten_tas_1](../../assets/disc-art/season-2/tokuten_tas_1-2c06c37208.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ TOHO animation STORE · tokuten_tas_2](../../assets/disc-art/season-2/tokuten_tas_2-0423d70c4a.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ TOHO animation STORE · tokuten_tas_3](../../assets/disc-art/season-2/tokuten_tas_3-8cc0efae90.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ TOHO animation STORE · tokuten_tas_5](../../assets/disc-art/season-2/tokuten_tas_5-3be8636d02.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ TOHO animation STORE · tokuten_tas_6](../../assets/disc-art/season-2/tokuten_tas_6-b93f1d1c86.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [◆ TOHO animation STORE · tokuten_tas_7](../../assets/disc-art/season-2/tokuten_tas_7-5e797b4164.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [法人共通メーカー連動購入特典 · tokuten_zenkanbox_1](../../assets/disc-art/season-2/tokuten_zenkanbox_1-f4a9c57656.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [法人共通メーカー連動購入特典 · tokuten_zenkanbox_2](../../assets/disc-art/season-2/tokuten_zenkanbox_2-b8f7d8559f.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten_2nd.php) |
+| [Amazon · tokuten_amazon1](../../assets/disc-art/season-3/tokuten_amazon1-e66759b7e5.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [Amazon · tokuten_amazon2](../../assets/disc-art/season-3/tokuten_amazon2-23a7480f77.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate1](../../assets/disc-art/season-3/tokuten_animate1-c3068ea5d3.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate2](../../assets/disc-art/season-3/tokuten_animate2-b9423f8b9b.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate3](../../assets/disc-art/season-3/tokuten_animate3-513695ed27.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate4](../../assets/disc-art/season-3/tokuten_animate4-a647ed364b.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate5](../../assets/disc-art/season-3/tokuten_animate5-670b037a36.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate6](../../assets/disc-art/season-3/tokuten_animate6-79eaa331bf.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [アニメイト · tokuten_animate7](../../assets/disc-art/season-3/tokuten_animate7-3f364c1150.jpg) | 840 × 475 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [法人共通メーカー Vol.1早期予約特典 · tokuten_early_vol1](../../assets/disc-art/season-3/tokuten_early_vol1-718d6d4c85.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [MAPPA online shop · tokuten_mappa1](../../assets/disc-art/season-3/tokuten_mappa1-b28fd06ad6.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [楽天ブックス · tokuten_rakuten1](../../assets/disc-art/season-3/tokuten_rakuten1-458a594cc1.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [楽天ブックス · tokuten_rakuten2](../../assets/disc-art/season-3/tokuten_rakuten2-de2c2abac9.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas1](../../assets/disc-art/season-3/tokuten_tas1-f518b86874.png) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas2](../../assets/disc-art/season-3/tokuten_tas2-3b7d26f222.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas3](../../assets/disc-art/season-3/tokuten_tas3-8deb17d8be.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas4](../../assets/disc-art/season-3/tokuten_tas4-ff174cf3fe.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas5](../../assets/disc-art/season-3/tokuten_tas5-a273b2b218.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas6](../../assets/disc-art/season-3/tokuten_tas6-0d3643ba9a.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [TOHO animation STORE ONLINE · tokuten_tas7](../../assets/disc-art/season-3/tokuten_tas7-fe09d260b6.jpg) | 840 × 732 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |
+| [法人共通メーカー 全巻購入特典 · tokuten_zenkan](../../assets/disc-art/season-3/tokuten_zenkan-f81145fb05.jpg) | 840 × 622 | [Source / 出典](https://jujutsukaisen.jp/bddvd/tokuten.php) |

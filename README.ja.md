@@ -4,7 +4,7 @@
 
 [ギャラリーを開く](https://furinaaa-cancan.github.io/jujutsu-kaisen-archive/?lang=ja) · [画像目録](catalog/assets.csv) · [出典一覧](catalog/sources.csv)
 
-『呪術廻戦』の公式公開資料を **705 ページ**から集め、**2,048 点**（403.7 MiB）の画像を収録しています。原作コミックスの書影、TV アニメ第1期から「死滅回游」までのキャラクター・場面カット、『劇場版 呪術廻戦 0』の宣伝素材を閲覧できます。『呪術廻戦≡』やゲーム、舞台、展覧会の資料も収録しています。
+『呪術廻戦』の公式公開資料を **1,179 ページ**から集め、**3,147 点**（561.4 MiB）の画像を収録しています。原作コミックスの書影、TV アニメ第1期から「死滅回游」までのキャラクター・場面カット、『劇場版 呪術廻戦 0』の宣伝素材を閲覧できます。『呪術廻戦≡』やゲーム、舞台、展覧会の資料も収録しています。
 
 <table><tr>
 <td align="center"><a href="assets/key-visuals/anniversary-gallery/kv04-363c9df8ee.jpg"><img src="assets/key-visuals/anniversary-gallery/kv04-363c9df8ee.jpg" alt="TV アニメ第1期" width="220"></a><br>TV アニメ第1期</td>
@@ -15,6 +15,8 @@
 
 ## 資料を探す
 
+- **舞台衣裳** · 歴代5公演のキャストビジュアルを公演別に閲覧できます。[2022年](assets/event-art/stage-2022/) · [2023年](assets/event-art/stage-2023/) · [2024年](assets/event-art/stage-2024/) · [2025年](assets/event-art/stage-2025/) · [2026年](assets/event-art/stage-2026/)
+- **ゲームのビジュアル** · 『戦華双乱』のキャラクターイラスト・紹介用スクリーンショットと、『ファントムパレード』3周年の壁紙を収録。[キャラクターイラスト](assets/character-art/cursed-clash/) · [スクリーンショット](assets/game-art/cursed-clash/) · [3周年の壁紙・告知画像](assets/game-art/phantom-parade-3rdanniversary/)
 - **劇場版** · 『劇場版 呪術廻戦 0』のキャラクター立ち絵、復活上映の告知画像、Blu-ray の店舗別特典を収録。[キャラクター立ち絵](assets/character-art/movie-0/) · [Blu-ray・DVD 関連資料](assets/disc-art/movie-0/)
 - **展覧会** · 芥見下々『呪術廻戦』展の公式グッズ写真と、アニメーション呪術廻戦展「懐玉・玉折」「渋谷事変」の展示ビジュアルを閲覧できます。[原作展](https://jujutsuten.com/goods/) · [アニメーション展](https://www.mbs.jp/jujutsukaisenten/)
 - **ゲーム** · 『ファントムパレード』の1周年記念イラストや、ゲーム内イベントの歩みをたどれます。[1周年記念画像](assets/game-art/phantom-parade-anniversary/)
@@ -22,19 +24,19 @@
 | 分類 | 画像数 | 原寸ファイル |
 | --- | ---: | --- |
 | [キービジュアル・ポスター](catalog/categories/key-visuals.md) | 29 | [開く](assets/key-visuals/) |
-| [キャラクター立ち絵](catalog/categories/character-art.md) | 123 | [開く](assets/character-art/) |
+| [キャラクター立ち絵](catalog/categories/character-art.md) | 150 | [開く](assets/character-art/) |
 | [キャラクターポートレート](catalog/categories/portraits.md) | 125 | [開く](assets/portraits/) |
 | [各話の場面カット](catalog/categories/episode-stills.md) | 517 | [開く](assets/episode-stills/) |
 | [書影](catalog/categories/book-covers.md) | 36 | [開く](assets/book-covers/) |
 | [作品ロゴ](catalog/categories/logos.md) | 3 | [開く](assets/logos/) |
-| [カード・ブロマイド](catalog/categories/cards.md) | 181 | [開く](assets/cards/) |
-| [アクリルスタンド](catalog/categories/acrylic-stands.md) | 314 | [開く](assets/acrylic-stands/) |
-| [その他のグッズ](catalog/categories/merchandise.md) | 383 | [開く](assets/merchandise/) |
+| [カード・ブロマイド](catalog/categories/cards.md) | 346 | [開く](assets/cards/) |
+| [アクリルスタンド](catalog/categories/acrylic-stands.md) | 374 | [開く](assets/acrylic-stands/) |
+| [その他のグッズ](catalog/categories/merchandise.md) | 805 | [開く](assets/merchandise/) |
 | [PV・MV サムネイル](catalog/categories/video-thumbnails.md) | 37 | [開く](assets/video-thumbnails/) |
-| [CD ジャケット](catalog/categories/music-art.md) | 19 | [開く](assets/music-art/) |
-| [Blu-ray・DVD 関連ビジュアル](catalog/categories/disc-art.md) | 66 | [開く](assets/disc-art/) |
-| [ゲームの告知ビジュアル](catalog/categories/game-art.md) | 36 | [開く](assets/game-art/) |
-| [舞台・展覧会ビジュアル](catalog/categories/event-art.md) | 14 | [開く](assets/event-art/) |
+| [CD ジャケット](catalog/categories/music-art.md) | 29 | [開く](assets/music-art/) |
+| [Blu-ray・DVD 関連ビジュアル](catalog/categories/disc-art.md) | 165 | [開く](assets/disc-art/) |
+| [ゲームの告知ビジュアル](catalog/categories/game-art.md) | 177 | [開く](assets/game-art/) |
+| [舞台・展覧会ビジュアル](catalog/categories/event-art.md) | 189 | [開く](assets/event-art/) |
 | [アニメ公式ニュース掲載画像](catalog/categories/publicity.md) | 165 | [開く](assets/publicity/) |
 
 [書体とライセンス](assets/fonts/noto-serif-jp/) · [キービジュアル5点の参考配色](assets/palettes/) · [公式グッズ索引・5,991 件](catalog/merchandise.csv)
