@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="按角色、篇章与素材类型浏览咒术回战的官方公开宣传图，查阅原图与出处。">
-  <title>咒术回战同人素材整理库</title>
+  <meta name="description" content="Browse Jujutsu Kaisen illustrations, episode stills and publicity images with links to their original sources.">
+  <title>Jujutsu Kaisen Fan Archive</title>
   <link rel="stylesheet" href="archive.css">
   <script src="archive.js" defer></script>
 </head>
 <body>
   <header>
-    <div class="mast"><span lang="en">Jujutsu Kaisen / Fan Archive</span><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive">GitHub ↗</a></div>
-    <h1>咒术回战<span>同人素材整理库</span></h1>
-    <nav aria-label="资料"><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/tree/main/assets/fonts">排版字体 ↗</a><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/tree/main/assets/palettes">主视觉色板 ↗</a></nav>
+    <div class="mast"><a id="language" href="?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive">GitHub ↗</a></div>
+    <h1><b data-ja="呪術廻戦">Jujutsu Kaisen</b><span data-ja="ファンアーカイブ">Fan Archive</span></h1>
+    <nav><a data-ja="書体 ↗" href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/tree/main/assets/fonts">Typefaces ↗</a><a data-ja="参考配色 ↗" href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/tree/main/assets/palettes">Color palettes ↗</a></nav>
   </header>
   <main>
     <form role="search">
-      <label>素材分类<select id="category"><option value="">全部分类</option></select></label>
-      <label>搜索素材<input type="search" id="query" placeholder="角色、篇章、集数或标题" autocomplete="off"></label>
+      <label><span data-ja="分類">Category</span><select id="category"><option value="" data-ja="すべて">All categories</option></select></label>
+      <label><span data-ja="画像を検索">Search images</span><input type="search" id="query" placeholder="Character, episode, arc or title" autocomplete="off"></label>
     </form>
-    <p id="status" role="status">正在载入素材清单…</p>
-    <noscript><p>请启用 JavaScript 或在 GitHub 仓库中按分类浏览。</p></noscript>
+    <p id="status" role="status" data-ja="画像目録を読み込んでいます…">Loading the collection…</p>
+    <noscript><p>Enable JavaScript or browse the category folders on GitHub.</p></noscript>
     <ul id="results"></ul>
-    <div class="pager" hidden><button id="previous" type="button">上一页</button><span id="page"></span><button id="next" type="button">下一页</button></div>
-    <template id="card"><li><a class="preview"><img loading="lazy" alt=""></a><div class="caption"><small></small><a class="name"></a><a class="source">出处 ↗</a></div></li></template>
+    <div class="pager" hidden><button id="previous" type="button" data-ja="前へ">Previous</button><span id="page"></span><button id="next" type="button" data-ja="次へ">Next</button></div>
+    <template id="card"><li><a class="preview"><img loading="lazy" alt=""></a><div class="caption"><small></small><a class="name"></a><a class="source">Source ↗</a></div></li></template>
   </main>
-  <footer>仅限非商业同人参考。图片权利归各自权利人。<a href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/blob/main/使用协议.md">使用说明 ↗</a></footer>
+  <footer><span data-ja="非営利のファン向け資料です。画像の権利は各権利者に帰属します。">For noncommercial fan reference. Images belong to their respective rights holders.</span><a data-ja="利用案内 ↗" href="https://github.com/Furinaaa-Cancan/jujutsu-kaisen-archive/blob/main/USAGE.md">Credits and use ↗</a></footer>
 </body>
 </html>

@@ -2,20 +2,32 @@ const element = id => document.getElementById(id);
 const category = element('category');
 const query = element('query');
 const pager = document.querySelector('.pager');
+const locale = new URLSearchParams(location.search).get('lang') === 'ja' ? 'ja' : 'en';
+const japanese = locale === 'ja';
+if (japanese) {
+  document.documentElement.lang = 'ja';
+  document.title = '呪術廻戦 ファンアーカイブ';
+  document.querySelector('meta[name="description"]').content = 'キャラクター立ち絵、場面カット、公式の告知画像を出典付きで閲覧できます。';
+  for (const node of document.querySelectorAll('[data-ja]')) node.textContent = node.dataset.ja;
+  const language = element('language');
+  language.href = '?lang=en';
+  language.lang = language.hreflang = 'en';
+  language.textContent = 'English';
+  query.placeholder = 'キャラクター名・話数・章・タイトル';
+}
 const groups = {
-  'hidden-inventory': '怀玉・玉折', shibuya: '涩谷事变', 'culling-game': '死灭回游',
-  'movie-0': '剧场版 0', 'season-1': '第一季', 'season-2': '第二季', 'season-3': '第三季',
-  'shibuya-culling-game': '涩谷事变 × 死灭回游', 'anniversary-gallery': '五周年画廊',
-  shueisha: '集英社', manga: '原作', modulo: '咒术回战≡', publicity: '游戏宣传',
-  stage: '舞台剧', exhibition: '原作展', 'official-goods': '官方周边', 'blu-ray-dvd': '影碟',
-  soundtrack: '音乐', 'official-video': '官方视频', tv: 'TV 动画'
+  'hidden-inventory': 'Hidden Inventory 懐玉 玉折', shibuya: 'Shibuya Incident 渋谷事変',
+  'culling-game': 'Culling Game 死滅回游', 'movie-0': 'Jujutsu Kaisen 0 劇場版 呪術廻戦 0',
+  'season-1': 'Season 1 第1期', 'season-2': 'Season 2 第2期', 'season-3': 'Season 3 第3期',
+  'shibuya-culling-game': 'Shibuya Incident Culling Game 渋谷事変 死滅回游',
+  'anniversary-gallery': '5th anniversary アニメ5周年', 'phantom-parade-anniversary': 'Phantom Parade ファントムパレード',
+  'manga-exhibition': 'Akutami Exhibition 芥見下々展', 'animation-exhibition': 'Animation Exhibition アニメーション呪術廻戦展'
 };
 const aliases = [
-  ['五条悟', '五条悟', 'gojo'], ['伏黒恵', '伏黑惠', 'megumi'], ['虎杖悠仁', 'itadori', 'yuji'],
-  ['釘崎野薔薇', '钉崎野蔷薇', 'nobara'], ['両面宿儺', '两面宿傩', 'sukuna'],
-  ['乙骨憂太', '乙骨忧太', 'yuta'], ['夏油傑', '夏油杰', 'geto'], ['禪院真希', '禅院真希', 'maki'],
-  ['狗巻棘', '狗卷棘', 'inumaki'], ['パンダ', '熊猫', 'panda'], ['懐玉', '怀玉'], ['渋谷', '涩谷'],
-  ['死滅回游', '死灭回游'], ['脹相', '胀相'], ['七海建人', 'nanami'], ['伏黒甚爾', '伏黑甚尔', 'toji']
+  ['五条悟', 'satoru', 'gojo'], ['伏黒恵', 'megumi', 'fushiguro'], ['虎杖悠仁', 'itadori', 'yuji'],
+  ['釘崎野薔薇', 'kugisaki', 'nobara'], ['両面宿儺', 'sukuna'], ['乙骨憂太', 'okkotsu', 'yuta'],
+  ['夏油傑', 'suguru', 'geto'], ['禪院真希', 'zenin maki'], ['狗巻棘', 'inumaki'], ['パンダ', 'panda'],
+  ['脹相', 'choso'], ['七海建人', 'nanami'], ['伏黒甚爾', 'toji']
 ];
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
 const pageSize = 36;
@@ -36,15 +48,19 @@ function render() {
     preview.href = item.file;
     preview.setAttribute('aria-label', item.title);
     card.querySelector('img').src = item.thumb;
-    card.querySelector('small').textContent = categories[item.category] + ' · ' + item.size;
+    card.querySelector('small').textContent = categories[item.category][locale] + ' · ' + item.size;
     const name = card.querySelector('.name');
     name.href = item.file;
     name.textContent = item.title;
-    card.querySelector('.source').href = item.source;
+    const source = card.querySelector('.source');
+    source.href = item.source;
+    source.textContent = japanese ? '出典 ↗' : 'Source ↗';
     cards.append(card);
   }
   element('results').replaceChildren(cards);
-  element('status').textContent = matches.length ? matches.length + ' 张素材' : '没有找到匹配的素材，试试其他分类或关键词。';
+  element('status').textContent = matches.length
+    ? new Intl.NumberFormat(locale).format(matches.length) + (japanese ? ' 点' : ' images')
+    : (japanese ? '該当する画像がありません。' : 'No matching images.');
   pager.hidden = pages < 2;
   element('page').textContent = (page + 1) + ' / ' + pages;
   element('previous').disabled = page === 0;
@@ -64,9 +80,9 @@ async function start() {
   const data = await response.json();
   categories = data.categories;
   items = data.items;
-  for (const [id, name] of Object.entries(categories)) category.add(new Option(name, id));
+  for (const [id, name] of Object.entries(categories)) category.add(new Option(name[locale], id));
   for (const item of items) {
-    const base = normalize([item.title, categories[item.category], groups[item.group] || item.group, item.group].join(' '));
+    const base = normalize([item.title, ...Object.values(categories[item.category]), groups[item.group] || item.group, item.group].join(' '));
     const synonyms = aliases.filter(names => names.some(name => base.includes(normalize(name)))).flat();
     item.keywords = base + normalize(synonyms.join(' '));
   }
@@ -77,4 +93,4 @@ async function start() {
   element('next').addEventListener('click', () => changePage(1));
   render();
 }
-start().catch(() => { element('status').textContent = '清单载入失败。请刷新页面，或通过上方 GitHub 链接浏览。'; });
+start().catch(() => { element('status').textContent = japanese ? '目録を読み込めませんでした。GitHub からも閲覧できます。' : 'The collection could not be loaded. Refresh or browse it on GitHub.'; });

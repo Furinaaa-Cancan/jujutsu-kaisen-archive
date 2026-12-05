@@ -18,7 +18,8 @@ def main():
     shutil.copytree(ROOT / 'site', OUTPUT, dirs_exist_ok=True)
     thumbnails = OUTPUT / 'thumbs'
     thumbnails.mkdir(exist_ok=True)
-    categories = dict(csv.reader((ROOT / 'catalog/categories.tsv').read_text().splitlines(), delimiter='\t'))
+    with (ROOT / 'catalog/categories.tsv').open(encoding='utf-8', newline='') as file:
+        categories = {key: {'en': en, 'ja': ja} for key, en, ja in csv.reader(file, delimiter='\t')}
     items = []
     with (ROOT / 'catalog/assets.csv').open(encoding='utf-8', newline='') as file:
         for row in csv.DictReader(file):

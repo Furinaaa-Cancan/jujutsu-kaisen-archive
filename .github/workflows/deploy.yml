@@ -1,4 +1,4 @@
-name: 咒术回战素材库 · 校验与发布
+name: Verify and publish the archive
 on:
   push:
     branches: [main]
